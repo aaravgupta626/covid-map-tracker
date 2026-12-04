@@ -1,4 +1,4 @@
-"""Tests for src/covid_map.py — run on a small synthetic frame, no network."""
+"""Tests for src/covid_map.py - run on a small synthetic frame, no network."""
 
 import sys
 from pathlib import Path
