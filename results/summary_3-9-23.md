@@ -1,4 +1,4 @@
-# COVID-19 confirmed cases — 3/9/23
+# COVID-19 confirmed cases - 3/9/23
 
 Source: Johns Hopkins CSSE global time series (289 rows, 287 plotted, 2 skipped: no coordinates).
 World total (plotted locations): 675,048,320.

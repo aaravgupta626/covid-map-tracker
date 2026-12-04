@@ -1,4 +1,4 @@
-# COVID-19 confirmed cases — 6/5/20
+# COVID-19 confirmed cases - 6/5/20
 
 Source: Johns Hopkins CSSE global time series (289 rows, 287 plotted, 2 skipped: no coordinates).
 World total (plotted locations): 6,785,689.
