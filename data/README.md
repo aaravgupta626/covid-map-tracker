@@ -25,7 +25,7 @@ That is why a copy is bundled here instead of fetched at run time.
 - Sanity checks, verified 2026-12-04: no missing values in the case columns,
   no negative counts, world total 6,789,073 on 6/5/20 and 676,570,149 on
   3/9/23 (raw column sums, including the two rows with no coordinates that
-  the map skips — see the README).
+  the map skips - see the README).
 
 ## Columns
 
