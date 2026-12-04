@@ -4,7 +4,7 @@ The original notebook (2020-12-26) was 3 cells: load the JHU CSV, draw a
 folium map with identical pins for the hard-coded date 6/5/20, and print a
 dtype. This script rebuilds it as a documented notebook that parameterises
 the date, sizes markers by case count, exports the map HTML, and adds a
-top-10 summary — then executes it with nbclient so the saved outputs are
+top-10 summary - then executes it with nbclient so the saved outputs are
 real.
 """
 
@@ -51,7 +51,7 @@ def build() -> nbf.NotebookNode:
             count, and exports a standalone HTML map plus a top-10 summary.
 
             Data: Johns Hopkins CSSE, `time_series_covid19_confirmed_global.csv`
-            (archived — Johns Hopkins stopped updating it in March 2023, so the
+            (archived - Johns Hopkins stopped updating it in March 2023, so the
             last date in the file is 3/9/23). A copy is bundled in `data/`;
             `scripts/download_data.py` re-fetches and verifies it.
             """
@@ -73,8 +73,8 @@ def build() -> nbf.NotebookNode:
         md(
             """
             The file has one row per location (289 rows: 201 countries, some with
-            province/state rows). Two rows have no coordinates — "Repatriated
-            Travellers, Canada" and "Unknown, China" — so they cannot be placed
+            province/state rows). Two rows have no coordinates - "Repatriated
+            Travellers, Canada" and "Unknown, China" - so they cannot be placed
             on a map; they are counted and named below rather than silently
             dropped.
             """
@@ -138,7 +138,7 @@ def build() -> nbf.NotebookNode:
             """
             ## Export the map
 
-            The original notebook never saved the map — it only rendered it in
+            The original notebook never saved the map - it only rendered it in
             the notebook. The standalone file below is the deliverable; open it
             in any browser.
             """
