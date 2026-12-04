@@ -12,7 +12,7 @@ three things were wrong with it as a deliverable:
 
 1. **The date was hard-coded.** The map could only ever show 6/5/20.
 2. **Every location got an identical pin.** A place with 100 cases looked
-   exactly like a place with 2 million — the map encoded no magnitude.
+   exactly like a place with 2 million - the map encoded no magnitude.
 3. **The map was never saved.** It only rendered inside the notebook.
 
 This rebuild fixes all three: the date is a parameter (CLI `--date` or the
@@ -42,20 +42,20 @@ Or run the notebook: `notebooks/covid_map_tracker.ipynb` (executed, 8 cells,
 
 Data: JHU CSSE `time_series_covid19_confirmed_global.csv`, 289 rows
 (201 countries, some with province/state rows), dates 1/22/20 → 3/9/23.
-The file is archived — Johns Hopkins stopped updating it in March 2023, so
+The file is archived - Johns Hopkins stopped updating it in March 2023, so
 3/9/23 is the last date. A copy is bundled in `data/`; run
 `scripts/download_data.py` to re-fetch and verify it (md5 checked).
 
 | Date | Locations plotted | World total (plotted) | Top location |
 | --- | ---: | ---: | --- |
-| 6/5/20 (original date) | 287 | 6,785,689 | US — 1,902,280 (28.03%) |
-| 3/9/23 (last date) | 287 | 675,048,320 | US — 103,802,702 (15.38%) |
+| 6/5/20 (original date) | 287 | 6,785,689 | US - 1,902,280 (28.03%) |
+| 3/9/23 (last date) | 287 | 675,048,320 | US - 103,802,702 (15.38%) |
 
 Two rows have no coordinates and cannot be placed on a map. They are counted
 and named in every summary rather than silently dropped:
 
-- **Repatriated Travellers, Canada** — 0 cases on 6/5/20, 13 on 3/9/23.
-- **Unknown, China** — 3,384 cases on 6/5/20, 1,521,816 on 3/9/23. This is
+- **Repatriated Travellers, Canada** - 0 cases on 6/5/20, 13 on 3/9/23.
+- **Unknown, China** - 3,384 cases on 6/5/20, 1,521,816 on 3/9/23. This is
   why the plotted world total is lower than the file's raw column sum.
 
 Top 10 on 6/5/20: US 1,902,280; Brazil 653,103; Russia 449,256; United
