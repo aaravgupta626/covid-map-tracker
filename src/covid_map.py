@@ -159,7 +159,7 @@ def run(date: str | None, data_path: str | Path, out_dir: str | Path) -> dict:
     top = top_table(rows)
     summary_path = out_dir / f"summary_{safe_date}.md"
     lines = [
-        f"# COVID-19 confirmed cases — {date}",
+        f"# COVID-19 confirmed cases - {date}",
         "",
         f"Source: Johns Hopkins CSSE global time series "
         f"({len(df)} rows, {len(rows)} plotted, {n_dropped} skipped: no coordinates).",
