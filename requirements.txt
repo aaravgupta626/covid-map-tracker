@@ -1,0 +1,8 @@
+pandas>=2.0
+folium>=0.15
+requests>=2.31
+# nbformat / nbclient / ipykernel only needed to re-execute notebooks/covid_map_tracker.ipynb
+nbformat>=5.9
+nbclient>=0.8
+# pytest only needed to run tests/
+pytest>=8.0
